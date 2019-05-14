@@ -29,3 +29,13 @@ toequals()
 }
 
 class Employee (int Int, name:String)
+
+--> This is very verbose..
+
+Other reason are...
+
+1. Scala is fully oop. Java has int/float are data types not objects. So its not fully OOPs
+2. Scala supports impertative and functional
+
+Imperative Style in Java :
+3. 
